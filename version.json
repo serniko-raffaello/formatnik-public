@@ -1,6 +1,6 @@
 {
-  "latest_version": "0.2.3",
-  "download_url": "https://github.com/serniko-raffaello/formatnik-public/releases/download/v0.2.3/formatnik-v0.2.3.zip",
-  "sha256": "024fa24b189a01c0e10fa470041f076669ed5222ee53442c953bc6545cf80bbf",
-  "notes": "- Bug report! Możliwość zgłoszenia błędu w programie.\n- Więcej grafik Formatusia!\n- Trochę inna organizacja katalogu assets."
+  "latest_version": "0.4",
+  "download_url": "https://github.com/serniko-raffaello/formatnik-public/releases/download/v0.4/formatnik-v0.4.zip",
+  "sha256": "1010eccf47d19cd7a53734f1d7ef25c2ae8dfc0ace60f11dc134a464e033e6bf",
+  "notes": "Formatnik ma teraz README w formie pliku PDF."
 }
