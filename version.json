@@ -1,6 +1,6 @@
 {
-  "latest_version": "0.5",
-  "download_url": "https://github.com/serniko-raffaello/formatnik-public/releases/download/v0.5/formatnik-v0.5.zip",
-  "sha256": "396419c53e1e6cc56a6173c71f30914a514564b6e491b48bc230d4c360132bf4",
-  "notes": "Nowa funkcja: zapisz oddzielnie grafiki z pliku. Dzięki niej można:\n- wczytać pliki, jak np. PDF, Word i inne;\n- zapisać osobno każdą grafikę z każdego z tych plików."
+  "latest_version": "0.6",
+  "download_url": "https://github.com/serniko-raffaello/formatnik-public/releases/download/v0.6/formatnik-v0.6.zip",
+  "sha256": "2ac863e75f35a2d92350f9781c770e1a79f07bb73d00a311d2a8df33f98cefc9",
+  "notes": "Dodana nowa funkcja: kompresja plików!"
 }
